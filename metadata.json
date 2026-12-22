@@ -1,0 +1,6 @@
+{
+  "name": "Beyond Accounting",
+  "description": "정확한 숫자, 명확한 판단. 당신의 비즈니스에 확신을 더하는 회계법인 Beyond Accounting 공식 기업 홈페이지입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
