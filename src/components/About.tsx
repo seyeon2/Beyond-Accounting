@@ -1,6 +1,7 @@
 import ResilientImage from './ResilientImage';
+import boardroomImage from '../assets/images/about_boardroom_trust_1797944408274.jpg';
 
-const BOARDROOM_IMAGE = '/src/assets/images/about_boardroom_trust_1797944408274.jpg';
+const BOARDROOM_IMAGE = boardroomImage;
 
 const CORE_VALUES = [
   {

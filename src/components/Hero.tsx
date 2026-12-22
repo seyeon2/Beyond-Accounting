@@ -1,11 +1,12 @@
 import { ArrowDownRight, ArrowRight } from 'lucide-react';
 import ResilientImage from './ResilientImage';
+import heroImage from '../assets/images/hero_seoul_finance_1797944406196.jpg';
 
 interface HeroProps {
   onNavigateContact: () => void;
 }
 
-const HERO_IMAGE = '/src/assets/images/hero_seoul_finance_1797944406196.jpg';
+const HERO_IMAGE = heroImage;
 
 export default function Hero({ onNavigateContact }: HeroProps) {
   return (

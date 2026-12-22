@@ -1,5 +1,8 @@
 import { ArrowUpRight } from 'lucide-react';
 import ResilientImage from './ResilientImage';
+import inheritanceTaxImage from '../assets/images/service_inheritance_tax_1797944873721.jpg';
+import giftSuccessionImage from '../assets/images/service_gift_succession_1797944873622.jpg';
+import taxAuditAdvisoryImage from '../assets/images/service_tax_audit_advisory_1797944872776.jpg';
 
 export type ServiceName =
   | '상속세 신고 및 절세 자문'
@@ -26,7 +29,7 @@ const CORE_SERVICES: ServiceItem[] = [
     index: '01',
     title: '상속세 신고 및 절세 자문',
     subtitle: 'Inheritance Tax Advisory',
-    image: '/src/assets/images/service_inheritance_tax_1797944873721.jpg',
+    image: inheritanceTaxImage,
     imageAlt: '상속세 검토를 위해 네이비 가죽 서류철과 만년필, 안경이 정돈된 회계법인 상담 테이블',
     description:
       '상속 재산의 정확한 평가부터 각종 공제 적용, 사전 절세 전략 수립, 납부 계획 안내까지 전 과정을 빈틈없이 지원합니다.',
@@ -40,7 +43,7 @@ const CORE_SERVICES: ServiceItem[] = [
     index: '02',
     title: '증여세 및 가업승계 컨설팅',
     subtitle: 'Gift Tax & Succession',
-    image: '/src/assets/images/service_gift_succession_1797944873622.jpg',
+    image: giftSuccessionImage,
     imageAlt: '도심이 보이는 현대적 회의실에서 진행되는 증여 및 가업승계 자문 미팅',
     description:
       '10년 단위 증여 플랜과 세대생략 증여 비교 분석, 가업승계 증여세 과세특례 및 가업상속공제 요건 정비를 체계적으로 설계합니다.',
@@ -54,7 +57,7 @@ const CORE_SERVICES: ServiceItem[] = [
     index: '03',
     title: '세무조사 대응 및 자산관리 자문',
     subtitle: 'Tax Audit & Wealth Advisory',
-    image: '/src/assets/images/service_tax_audit_advisory_1797944872776.jpg',
+    image: taxAuditAdvisoryImage,
     imageAlt: '네이비 서가와 데스크가 갖춰진 프라이빗 자문실에서 서류를 검토하는 회계사',
     description:
       '상속·증여 신고 이후 발생할 수 있는 세무조사와 자금출처 소명에 전문적으로 대응하며, 개인·법인의 지속적인 세무 건강을 관리합니다.',
